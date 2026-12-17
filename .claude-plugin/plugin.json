@@ -1,0 +1,7 @@
+{
+  "name": "whatsapp",
+  "description": "Ask Claude about one of your WhatsApp chats. Reads the WhatsApp Mac app's own data on your Mac: read-only, one chat at a time, saves nothing.",
+  "author": { "name": "Arttu Kaitila" },
+  "repository": "https://github.com/kaitila/whatsapp-skill",
+  "license": "MIT"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "whatsapp-skill",
+  "owner": { "name": "Arttu Kaitila" },
+  "metadata": { "description": "Read one WhatsApp chat with Claude, from the WhatsApp Mac app." },
+  "plugins": [
+    {
+      "name": "whatsapp",
+      "source": "./",
+      "description": "Ask Claude about one of your WhatsApp chats. Read-only, one chat at a time, saves nothing."
+    }
+  ]
+}
